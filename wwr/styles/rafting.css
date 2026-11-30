@@ -181,22 +181,6 @@ footer {
     gap: 1rem;
 }
 
-
-
-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 15px 20px;
-}
-.sociallinks {
-    display: flex;
-    gap: 12px;
-}
-.sociallinks img {
-    width: 32px;
-    height: 32px;
-}
 footer p {
     margin: 0;
     color: white;
@@ -213,16 +197,19 @@ footer .sociallinks a {
     font-weight: bold;
 }
 
-.sociallinks.img {
-                width: 30px;
-                height: 30px;
-                }
-
 footer .sociallinks a:hover {
     color: #e67e22;
 }
 
+.sociallinks {
+    display: flex;
+    gap: 12px;
+}
 
+.sociallinks img {
+    width: 32px;
+    height: 32px;
+}
 
 /* ===== PHONE - SMALL SCREEN ===== */
 @media (max-width: 600px) {
@@ -254,10 +241,9 @@ footer .sociallinks a:hover {
         justify-content: center;
         text-align: center;
     }
-
-
 }
 
+/* ===== CONTACT PAGE ===== */
 .contact-info {
     text-align: center;
     background: white;
@@ -333,4 +319,175 @@ footer .sociallinks a:hover {
     border: 1px solid #ccc;
     border-radius: 5px;
     width: 100%;
+}
+
+.contact-form button {
+    background: #0a2a5e;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ===== TRIPS PAGE ===== */
+.trips-hero {
+  text-align: center;
+  background-color: #023047;
+  color: white;
+  padding: 2rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+.trips-hero h1 { color: white; margin-bottom: 0.5rem; }
+.trips-hero p { max-width: 700px; margin: 0 auto 1rem; }
+.book-big {
+  display: inline-block;
+  background-color: #ffb703;
+  color: #023047;
+  padding: 0.8rem 2rem;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+}
+.trips-title { text-align: center; color: #023047; margin: 2rem 0 1rem; }
+.trips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.trip-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+  background: white;
+}
+.trip-card img { width: 100%; height: 180px; object-fit: cover; border-radius: 6px; }
+.trip-card a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  background-color: #023047;
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.trips-table { width: 100%; border-collapse: collapse; margin: 1rem auto; }
+.trips-table th, .trips-table td { border: 1px solid #ccc; padding: 0.75rem; text-align: center; }
+.trips-table th { background-color: #023047; color: white; }
+.trips-note { text-align: center; margin-top: 1rem; }
+
+/* ===== HOME PAGE ===== */
+.home-hero {
+  position: relative;
+  text-align: center;
+  color: white;
+  margin-bottom: 2rem;
+}
+.home-hero img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+.home-hero h1 {
+  position: absolute;
+  top: 30%;
+  left: 0;
+  right: 0;
+  color: white;
+  font-size: 2.5rem;
+  text-shadow: 2px 2px 5px #000;
+}
+.home-hero p {
+  position: absolute;
+  top: 48%;
+  left: 0;
+  right: 0;
+  font-size: 1.2rem;
+  text-shadow: 1px 1px 4px #000;
+}
+.hero-btn {
+  position: absolute;
+  top: 62%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #ffb703;
+  color: #023047;
+  padding: 0.8rem 2rem;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+}
+.home-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+.newsletter, .home-cta {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1.5rem;
+  background: white;
+}
+.newsletter input {
+  width: 100%;
+  padding: 0.6rem;
+  margin: 0.4rem 0 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.newsletter button {
+  background-color: #023047;
+  color: white;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.home-cta {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #023047;
+  color: white;
+}
+.home-cta h2 { color: white; }
+.home-cta a {
+  display: inline-block;
+  margin-top: 1rem;
+  background-color: #ffb703;
+  color: #023047;
+  padding: 0.7rem 1.5rem;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+}
+.home-info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+.info-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+  background: white;
+}
+.info-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+@media (max-width: 700px) {
+  .home-grid, .home-info { grid-template-columns: 1fr; }
+  .home-hero h1 { font-size: 1.8rem; }
 }
