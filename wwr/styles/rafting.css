@@ -203,7 +203,7 @@ footer .socialmedia a:hover {
 
 .socialmedia {
     display: flex;
-    gap: 12px;
+    gap: 15px;
 }
 
 .socialmedia img {
