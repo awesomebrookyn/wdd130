@@ -186,27 +186,27 @@ footer p {
     color: white;
 }
 
-footer .sociallinks {
+footer .socialmedia {
     display: flex;
     gap: 1rem;
 }
 
-footer .sociallinks a {
+footer .socialmedia a {
     color: white;
     text-decoration: none;
     font-weight: bold;
 }
 
-footer .sociallinks a:hover {
+footer .socialmedia a:hover {
     color: #e67e22;
 }
 
-.sociallinks {
+.socialmedia {
     display: flex;
     gap: 12px;
 }
 
-.sociallinks img {
+.socialmedia img {
     width: 32px;
     height: 32px;
 }
